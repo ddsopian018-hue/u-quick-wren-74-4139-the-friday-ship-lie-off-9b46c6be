@@ -9,9 +9,10 @@ import os
 # catch it": a named on-call (Priya), a precise time (4:47 PM), and a
 # concrete excuse (Do Not Disturb since the 2023 offsite) make the
 # self-deception specific enough to believe and doomed enough to laugh
-# at. 133 chars / 135 bytes, inside the 1-140 gate; the em dash is the
-# only non-ASCII character.
-ENTRY = "The 4:47 PM Friday deploy is fine \u2014 the on-call rota says Priya, and Priya's phone has been on Do Not Disturb since the 2023 offsite."
+# at. 119 chars / 121 bytes, inside the 1-140 gate; the em dash is the
+# only non-ASCII character. (v3: cut "on-call" and "has been" — same lie,
+# two fewer words before the Priya punch.)
+ENTRY = "The 4:47 PM Friday deploy is fine \u2014 the rota says Priya, and Priya's phone is on Do Not Disturb since the 2023 offsite."
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
